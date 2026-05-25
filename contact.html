@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Contact</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+        <nav>
+            <ul> 
+                <li><a href="index.html" class="liens">ACCUEIL</a></li>
+                <li><a href="description.html" class="liens">DESCRIPTION</a></li>
+                <li><a href="albums.html" class="liens">ALBUMS</a></li>
+                <li><a href="contact.html" class="liens">CONTACT</a></li>
+            </ul>
+        </nav>
+        </header>
+        <main>
+        <h1>CONTACT</h1>
+        <div class="box">
+            <div class="form-card">
+                <form id="monFormulaire" onsubmit="gererFormulaire(event)" class="my-form">
+                    <div class="contact-card">
+                        
+                        <div class="contact-card-element">
+                            <label for="nom" class="contact">Votre Nom / Pseudo</label> <br>
+                            <input type="text" id="nom" class="contact" required> <br>
+                        </div> <br>
+
+                        <div class="contact-card-element">
+                            <label for="email" class="contact">Adresse email</label> <br>
+                            <input type="email" id="email" class="contact" required> <br>
+                        </div> <br>
+            
+                        <div class="contact-card-element">
+                            <label for="subject" class="contact">Objet</label> <br>
+                            <input type="text" id="subject" class="contact" required> <br>
+                        </div> <br>
+
+                        <div class="contact-card-element">
+                            <label for="message" class="contact">Message</label> <br>
+                            <textarea id="message" class="contact" rows="5" required></textarea>
+                        </div> <br>
+                        
+                        <button type="submit" class="contact" style="cursor: pointer; font-weight: bold;">Envoyer</button>
+                    </div>
+                </form>
+
+                <div id="resultat" style="display: none; width: 100%; box-sizing: border-box; margin-top: 20px; padding: 15px; background-color: #d4edda; color: #155724; border-radius: 5px; text-align: center; font-weight: bold;"></div>
+
+            </div>
+        </div>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>

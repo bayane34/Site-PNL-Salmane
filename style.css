@@ -1,0 +1,402 @@
+body {
+    font-family: Arial, Heveltica, sans-serif;
+    margin: 0;
+    margin-bottom:1 rem;
+    text-align: center;
+    background-color: rgb(23, 30, 36);
+    display: flex;
+    flex-direction: column; 
+    min-height: 100vh;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+main {
+    flex: 1; 
+}
+
+nav {
+  background:rgb(12, 15, 18);   
+  padding: 1rem;
+  position: sticky;
+  top: 0px;
+}
+
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;       
+  gap: 1.5rem;
+}
+
+a {
+  color: white;        
+  text-decoration: none; 
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+nav a {
+  color: white;        
+  text-decoration: none; 
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.image {
+    display: flex;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-index {
+    height: 500px;
+}
+
+.image-image { 
+    transition: transform 0.3s ease;
+}
+
+.image-image.retrecie {
+    transform: scale(0.8);
+}
+
+.liens {
+    color: rgb(255, 255, 255);           
+    text-decoration: none; 
+    display: flex;
+    justify-content: left;
+}
+
+.liens:hover {
+    color:  rgb(177, 188, 201);            
+}
+
+.liens:visited {
+    color: rgb(255, 255, 255);           
+}
+
+h1 {
+    color: white;
+}
+
+h2 {
+    color: white;
+}
+
+h3 {
+    color: white;
+}
+
+.description-text {
+    padding: 50px 100px;
+}
+
+.titre-album-qlf {
+    color: rgb(199, 69, 112);
+}
+
+.titre-album-lmc {
+    color: rgb(210, 9, 76);
+}
+
+.titre-album-dll {
+    color: rgb(212, 146, 89);
+}
+
+.titre-album-df {
+    color: rgb(30, 114, 187);
+}
+
+.gallery {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center; 
+    max-width: 100%; 
+    padding: 40px 20px;
+    margin: 0 auto;
+}
+
+.card {
+    background: rgb(223, 223, 223);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    width: 200px;  
+    height: 250px; 
+    overflow: hidden; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+}
+
+.card-index {
+    background: rgb(223, 223, 223);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease; 
+    width: 500px;  
+    height: 500px;
+    overflow: hidden; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-index img {
+    width: 95%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.playlist-container {
+    display: flex;
+    gap: 2rem;
+    max-width: 800px;
+    padding: 50px 20px ;
+    margin: 0 auto;
+    align-items: flex-start;
+}
+
+.album-titre-display-qlf {
+    padding: .25rem .5rem;
+    text-decoration: none;
+    transition: all 250ms;
+    color: rgb(199, 69, 112);
+}
+
+.album-track-list-qlf {
+    list-style: none;     
+    padding: 0;
+    color: rgb(199, 69, 112);
+    margin: 0;
+    flex: 1;
+}
+
+.album-track-list-qlf li {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+    cursor: pointer; 
+    color: rgb(199, 69, 112);       
+    transition: color 0.3s; 
+}
+
+.album-titre-display-lemondechico {
+    padding: .25rem .5rem;
+    text-decoration: none;
+    transition: all 250ms;
+    color: rgb(210, 9, 76);
+}
+
+.album-track-list-lemondechico {
+    list-style: none;     
+    padding: 0;
+    color: rgb(210, 9, 76);
+}
+
+.album-track-list-lemondechico li {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+    cursor: pointer; 
+    color: rgb(210, 9, 76);       
+    transition: color 0.3s; 
+}
+
+.album-titre-display-danslalegende {
+    padding: .25rem .5rem;
+    text-decoration: none;
+    transition: all 250ms;
+    color: rgb(212, 146, 89);
+}
+
+.album-track-list-danslalegende {
+    list-style: none;     
+    padding: 0;
+    color: rgb(212, 146, 89);
+}
+
+.album-track-list-danslalegende li {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+    cursor: pointer; 
+    color: rgb(212, 146, 89);       
+    transition: color 0.3s; 
+}
+
+.album-titre-display-deuxfreres {
+    padding: .25rem .5rem;
+    text-decoration: none;
+    transition: all 250ms;
+    color: rgb(30, 114, 187);
+}
+
+.album-track-list-deuxfreres {
+    list-style: none;     
+    padding: 0;
+    color: rgb(30, 114, 187);
+}
+
+.album-track-list-deuxfreres li {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  cursor: pointer;       
+  color: rgb(30, 114, 187);       
+  transition: color 0.3s; 
+}
+
+.playlist-container {
+  display: flex;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+
+
+.playlist-image img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;   /* coins arrondis */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.playlist-card {
+    display: flex;
+    gap: 1.5rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 1rem;
+    width: 320px;
+    min-height: 200px;
+    align-items: flex-start;
+    transition: transform 0.2s ease;
+}
+
+.contact {
+    color: rgb(0, 0, 0);
+}
+
+.form-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 2rem;
+    max-width: 200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.my-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.my-form input {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #00a6ff;
+}
+
+.my-form textarea {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #00a6ff;
+}
+
+.my-form button {
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #00a6ff;
+}
+
+.my-form button:hover {
+    background: #28438b;
+}
+
+.pnl-cards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap; 
+    margin-bottom: 40px;
+    margin-top: 30px;
+}
+
+.pnl-card {
+    background-color: #151f28; 
+    border: 1px solid #22313f;
+    border-radius: 10px;
+    padding: 30px 25px;
+    flex: 1;
+    min-width: 280px; 
+    max-width: 350px;
+    text-align: left; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.pnl-card h3 {
+    font-size: 20px;
+    color: #fff;
+    margin: 15px 0 10px 0;
+}
+
+.pnl-card p {
+    font-size: 14px;
+    color: #94a3b8; 
+    line-height: 1.6;
+}
+
+.btn-pnl {
+    background-color: #1e272e; 
+    color: white; 
+    padding: 10px 20px; 
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px; 
+    cursor: pointer;
+    transition: 0.2s; 
+}
+
+.btn-pnl:hover {
+    background-color: #50549d; 
+    color: white;
+}
